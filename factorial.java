@@ -23,7 +23,7 @@ if (number == 0 )
     
  }
  System.out.println(factorial);
-
+return;    
 }
 
 
