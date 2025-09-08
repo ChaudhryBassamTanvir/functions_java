@@ -14,6 +14,11 @@ public static int addNumbers(int a, int b){
     return a+b;
 }
 
+
+public static int multiplyNumbers(int a, int b){
+    return a*b;
+}
+
     public static void main(String[] args) {
 
 
@@ -27,6 +32,10 @@ int num2= sc.nextInt();
 System.out.println(" the sum of "+ num1 +"  + " + num2 +" is " + addNumbers(num1, num2));
 
 
+int a1 = sc.nextInt();
+int a2 = sc.nextInt();
+
+System.out.println(" the multiplication of "+ a1 +"  x " + a2 +" is " + multiplyNumbers(a1, a2));
 
     }
 }
